@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-ink: #102a43;
+    --color-brand: #0f766e;
+    --color-paper: #f8fafc;
+    --color-gold: #fbbf24;
+    --color-navy: #0b1628;
+    --color-mist: #f1f5f9;
+}
+
+@layer base {
+    html { @apply scroll-smooth; }
+    body { @apply antialiased selection:bg-amber-200 selection:text-ink; }
+    :focus-visible { @apply outline-2 outline-offset-2 outline-teal-600; }
+}
+
+@layer components {
+    .btn { @apply inline-flex min-h-11 items-center justify-center rounded-xl px-4 py-2.5 text-sm font-semibold transition duration-200 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60; }
+    .btn-primary { @apply inline-flex min-h-11 items-center justify-center rounded-xl bg-brand px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition duration-200 hover:bg-teal-800 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60; }
+    .btn-dark { @apply inline-flex min-h-11 items-center justify-center rounded-xl bg-ink px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition duration-200 hover:bg-slate-800 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60; }
+    .btn-gold { @apply inline-flex min-h-11 items-center justify-center rounded-xl bg-gold px-4 py-2.5 text-sm font-semibold text-ink shadow-sm transition duration-200 hover:bg-amber-300 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60; }
+    .btn-secondary { @apply inline-flex min-h-11 items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition duration-200 hover:bg-slate-50 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60; }
+    .form-label { @apply mb-1.5 block text-sm font-semibold text-slate-700; }
+    .form-input { @apply block w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-slate-900 shadow-sm placeholder:text-slate-400 focus:border-brand focus:ring-4 focus:ring-teal-100; }
+    .card { @apply rounded-2xl border border-slate-200/80 bg-white shadow-sm; }
+    .eyebrow { @apply text-xs font-bold uppercase tracking-[.18em] text-teal-700; }
+    .page-title { @apply text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl; }
+    .page-subtitle { @apply mt-2 max-w-2xl text-base leading-7 text-slate-500; }
+    .data-card { @apply rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md; }
+    .status-pill { @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-bold; }
+}
