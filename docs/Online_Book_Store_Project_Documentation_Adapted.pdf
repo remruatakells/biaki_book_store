@@ -1,0 +1,698 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R] /Count 19 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1472 >>
+stream
+0.980 0.985 0.990 rg 0 0 612 792 re f
+0.090 0.200 0.350 rg 0 640 612 152 re f
+1.000 1.000 1.000 rg BT /F2 15 Tf 45.0 748.0 Td (NATIONAL INSTITUTE OF ELECTRONICS AND INFORMATION TECHNOLOGY) Tj ET
+1.000 1.000 1.000 rg BT /F1 9 Tf 45.0 722.0 Td (Deemed to be University Under District Category) Tj ET
+1.000 1.000 1.000 rg BT /F1 9 Tf 45.0 704.0 Td (NIELIT Aizawl Centre, Zuangtui) Tj ET
+0.190 0.320 0.450 rg BT /F2 13 Tf 54.0 686.0 Td (BCA MINOR PROJECT) Tj ET
+0.090 0.200 0.350 rg BT /F2 29 Tf 54.0 570.0 Td (MIZO E-BOOK STORE) Tj ET
+0.260 0.390 0.530 rg BT /F1 12 Tf 54.0 534.0 Td (A Laravel Book Marketplace for PDF and Physical Books) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 54.0 502.0 Td (Project report submitted in partial fulfilment of the requirements for the) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 54.0 486.0 Td (Bachelor of Computer Applications \(BCA\) Minor Project.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 54.0 465.0 Td (Session: 2024-2027) Tj ET
+1.000 1.000 1.000 rg BT /F1 9 Tf 45.0 444.0 Td (Under the guidance of: Lalsiamkima, Faculty, NIELIT Aizawl Centre) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 54.0 426.0 Td (Submitted by: Lalbiakhlui) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 54.0 405.0 Td (Roll No.: 2424BCA002) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 54.0 384.0 Td (Registration No.: 2405706) Tj ET
+0.830 0.870 0.910 RG 0.8 w 54 130 m 558 130 l S
+0.380 0.450 0.530 rg BT /F1 9 Tf 54.0 105.0 Td (BCA Minor Project Report  |  Session 2024-2027) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1585 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CERTIFICATE OF APPROVAL) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 684.0 Td (The project report entitled ìMizo E-Book Store: A Laravel Book Marketplace for PDF and) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 671.0 Td (Physical Booksî is submitted for consideration as a BCA Minor Project at NIELIT Aizawl) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 658.0 Td (Centre.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 638.0 Td (This page is reserved for review and approval by the institute.) Tj ET
+0.090 0.200 0.350 rg BT /F2 8.2 Tf 56.0 618.0 Td (Internal Examiner  |  External Examiner) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 609 m 558 609 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 602.0 Td (Signature: ____________________  |  Signature: ____________________) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 593 m 558 593 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 586.0 Td (Name: ________________________  |  Name: ________________________) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 577 m 558 577 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 570.0 Td (Date: _________________________  |  Date: _________________________) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 561 m 558 561 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 554.0 Td (Place: Aizawl) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 1 of 18) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1057 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CERTIFICATE OF COMPLETION) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 684.0 Td (This is a certificate page for completion of the project report entitled ìMizo E-Book Store:) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 671.0 Td (A Laravel Book Marketplace for PDF and Physical Booksî, submitted by Lalbiakhlui for the BCA) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 658.0 Td (Minor Project. The institute may complete this page after its review.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 638.0 Td (Project Guide: Lalsiamkima, Faculty, NIELIT Aizawl Centre) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 618.0 Td (Signature: ____________________ Date: _________________________ Place: Aizawl) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 2 of 18) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 897 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (DECLARATION) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 684.0 Td (I, Lalbiakhlui, declare that this report describes the Mizo E-Book Store project developed) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 671.0 Td (for the BCA Minor Project at NIELIT Aizawl Centre. This report has not been submitted to) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 658.0 Td (another institute for another qualification.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 638.0 Td (Signature: ____________________ Date: _________________________ Place: Aizawl) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 3 of 18) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 1144 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (ACKNOWLEDGMENT) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 684.0 Td (I would like to thank my project guide, Lalsiamkima, Faculty, NIELIT Aizawl Centre, for) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 671.0 Td (guidance and advice during this project. I also thank the Director-in-Charge, faculty, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 658.0 Td (technical staff of NIELIT Aizawl Centre for their support. I am grateful to my family and) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 645.0 Td (friends for their encouragement and feedback.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 625.0 Td (Date: _________________________ Place: Aizawl) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 605.0 Td (Lalbiakhlui Bachelor of Computer Applications Registration No.: 2405706) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 4 of 18) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 2795 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (ABSTRACT) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 684.0 Td (Mizo E-Book Store is a web application for listing, buying, and managing books. It supports) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 671.0 Td (PDF e-books and physical books. Buyers can browse approved books, place an order, and see) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 658.0 Td (their purchases in a Library. A buyer who has paid for a PDF book can open or download its) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 645.0 Td (file. Physical book orders include delivery details, stock control, and order status) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 632.0 Td (tracking.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 612.0 Td (The application is built with Laravel 12 and PHP 8.2 or later. It uses Laravel Blade pages,) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 599.0 Td (a relational database, and Vite with Tailwind CSS for front-end assets. The system has three) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 586.0 Td (roles: Buyer, Seller, and Admin. Sellers submit books for approval and manage their own) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 573.0 Td (catalogue and orders. Admin users review books and manage user roles, categories, purchases,) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 560.0 Td (and refund status.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 540.0 Td (Checkout prices are calculated on the server and can include GST. Physical books support) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 527.0 Td (prepaid and cash-on-delivery \(COD\) order records. The prepaid flow is a demonstration only;) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 514.0 Td (the project does not connect to a real payment gateway. The codebase includes automated) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 501.0 Td (feature tests for purchase, stock, delivery, PDF access, GST, cancellation, and role access.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 488.0 Td (This report does not claim those tests passed in a test run.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 468.0 Td (The project demonstrates how a role-based book marketplace can be built with Laravel. A real) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 455.0 Td (payment service, production deployment, and additional operational checks would be needed) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 442.0 Td (before using the application for real sales.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 5 of 18) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 1010 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CONTENTS) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 684.0 Td (- Introduction) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 668.5 Td (- System Analysis) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 653.0 Td (- System Design) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 637.5 Td (- Coding and Implementation) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 622.0 Td (- System Testing) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 606.5 Td (- Application Output and User Workflows) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 591.0 Td (- Limitations, Conclusion, and Future Scope) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 575.5 Td (Bibliography) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 6 of 18) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 4583 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CHAPTER 1: INTRODUCTION) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 678.0 Td (1.1 Introduction) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 657.0 Td (People use books for study, work, and enjoyment. A small book seller may need a simple way) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 644.0 Td (to display books and manage orders online. Buyers also need a place where they can find) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 631.0 Td (available books and check their orders.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 611.0 Td (Mizo E-Book Store is a web application that brings these tasks together. It supports PDF) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 598.0 Td (e-books and physical books. Buyers can browse a catalogue and use a Library to see their) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 585.0 Td (purchases. Sellers can submit books and manage orders for their own books. An administrator) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 572.0 Td (can review listings and manage parts of the marketplace.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 552.0 Td (The current Laravel project is separate from the older standalone PHP files that also exist) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 539.0 Td (in the parent workspace. This report describes only the Laravel application in the) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 526.0 Td (laravel-bookstore folder.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 500.0 Td (1.2 Objectives) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 479.0 Td (- Build a web catalogue for approved PDF and physical books.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 463.5 Td (- Let buyers register, sign in, buy books, and view their orders.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 448.0 Td (- Let sellers submit and manage their own books.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 432.5 Td (- Give administrators tools to approve books and manage users, categories, and purchases.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 417.0 Td (- Record stock, price, GST, payment method, delivery, and cancellation information.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 401.5 Td (- Protect buyer files and role-specific pages from unauthorized access.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 380.0 Td (1.3 Scope) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 359.0 Td (The application includes:) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 339.0 Td (- Buyer and seller registration and login.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 323.5 Td (- Public browsing and searching of approved books.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 308.0 Td (- Book formats for PDF and physical copies.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 292.5 Td (- Seller book submission, editing, and catalogue management.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 277.0 Td (- Admin approval and rejection of books.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 261.5 Td (- Purchase and Library pages for buyers.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 246.0 Td (- PDF open and download actions for eligible paid purchases.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 230.5 Td (- Physical book checkout with quantity, delivery address, stock, and tracking) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 218.0 Td (  information.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 202.5 Td (- Prepaid demonstration and COD order records for physical books.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 187.0 Td (- Seller delivery and payment status management.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 171.5 Td (- Buyer cancellation requests and seller review.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 156.0 Td (- GST and shipping price information.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 134.5 Td (1.4 System Limitations) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 113.5 Td (- The prepaid checkout is a demo. No real payment provider receives or verifies money.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 98.0 Td (- A refund action records a refunded status in the application; it does not return money) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 85.5 Td (  through a payment service.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 7 of 18) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 1509 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 728.0 Td (- The project does not connect tracking numbers to a courier service.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 712.5 Td (- A production deployment still needs configuration, operational security, backups, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 700.0 Td (  monitoring.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 684.5 Td (- The report does not include screenshots from the Laravel application. Screenshots from) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 672.0 Td (  the older PHP version would not represent this project.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 650.5 Td (1.5 Goals of the Application) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 629.5 Td (The main goal is to provide a clear online flow for book discovery and order management.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 616.5 Td (Buyers can see their own orders, sellers can manage their catalogue and fulfillment, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 603.5 Td (administrators can review listings and manage marketplace records. The design also keeps PDF) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 590.5 Td (files in private storage and calculates purchase totals on the server.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 8 of 18) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 4331 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CHAPTER 2: SYSTEM ANALYSIS) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 678.0 Td (2.1 Need for the System) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 657.0 Td (Managing a catalogue and orders through messages or paper records can make it hard to keep) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 644.0 Td (book details, stock, and order status up to date. A web application can provide one place) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 631.0 Td (for the catalogue and separate pages for buyers, sellers, and administrators.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 611.0 Td (This project addresses those needs with role-based access. Buyers see books and their own) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 598.0 Td (Library. Sellers see their own books, orders, and payment information. Administrators review) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 585.0 Td (listings and manage users and categories.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 559.0 Td (2.2 Feasibility Study) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 535.0 Td (Technical Feasibility) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 517.0 Td (The project uses Laravel, PHP, a relational database, and common web technologies. These) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 504.0 Td (tools can run on a local development computer or a compatible web server. Composer and npm) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 491.0 Td (manage the application dependencies and front-end build.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 468.0 Td (Operational Feasibility) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 450.0 Td (The application has distinct Buyer, Seller, and Admin workflows. A seller submits a book, an) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 437.0 Td (administrator reviews it, and a buyer can purchase it after approval. This gives each user a) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 424.0 Td (clear set of actions.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 401.0 Td (Economic Feasibility) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 383.0 Td (The project uses open-source development tools. A local demonstration can be run without a) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 370.0 Td (paid payment service. A real deployment may have hosting, domain, email, payment provider,) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 357.0 Td (and maintenance costs.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 331.0 Td (2.3 Hardware Requirements) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 310.0 Td (The project does not require specialized hardware for local development. A typical computer) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 297.0 Td (with enough memory and disk space to run PHP, a database server, Composer, and Node.js is) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 284.0 Td (suitable. A server used for public access should be sized for its expected traffic and file) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 271.0 Td (storage.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 245.0 Td (2.4 Software Requirements Specification) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 221.0 Td (Software Requirements) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 203.0 Td (- PHP 8.2 or later.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 187.5 Td (- Laravel 12 and Composer.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 172.0 Td (- A Laravel-supported database. The project setup instructions use MySQL.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 156.5 Td (- Node.js and npm for Vite and front-end assets.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 141.0 Td (- A modern web browser.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 122.5 Td (Functional Requirements) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 104.5 Td (- Users can register as a buyer or seller and sign in.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 89.0 Td (- Buyers can view approved books, search, and filter by format.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 9 of 18) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 1757 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 728.0 Td (- Sellers can create and edit books and view their own orders.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 712.5 Td (- Admin users can approve or reject books and manage categories and users.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 697.0 Td (- Buyers can create purchase records and view their Library.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 681.5 Td (- Buyers can access a PDF only when they own a paid purchase.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 666.0 Td (- Physical orders check stock and store delivery details.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 650.5 Td (- Sellers can update delivery status and eligible payment records.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 635.0 Td (- Buyers can request cancellation for eligible physical orders.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 616.5 Td (Non-Functional Requirements) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 598.5 Td (- Role and ownership checks limit access to private actions and records.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 583.0 Td (- Server-side validation protects data entry.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 567.5 Td (- Purchase totals are calculated on the server.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 552.0 Td (- Private PDF files are served only through an authorized route.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 536.5 Td (- The interface should be usable in a modern browser.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 10 of 18) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 4438 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CHAPTER 3: SYSTEM DESIGN) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 678.0 Td (3.1 Program Structure) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 657.0 Td (The Laravel application is divided into routes, controllers, models, middleware, views, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 644.0 Td (database migrations.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 624.0 Td (- routes/web.php defines public routes and protected Buyer, Seller, and Admin routes.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 608.5 Td (- app/Http/Controllers contains actions for authentication, books, purchases, sellers,) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 596.0 Td (  administrators, and cancellations.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 580.5 Td (- app/Models contains the User, Book, Category, and Purchase models.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 565.0 Td (- app/Http/Middleware/EnsureRole.php checks role access for protected route groups.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 549.5 Td (- resources/views contains Blade templates for the storefront and user portals.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 534.0 Td (- database/migrations defines the application tables and schema changes.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 518.5 Td (- database/seeders provides category and demo data setup.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 497.0 Td (3.2 Modularization Details) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 473.0 Td (Authentication Module) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 455.0 Td (Users can register as buyers or sellers, sign in, and sign out. Login and registration) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 442.0 Td (requests are limited to reduce repeated attempts. The admin role is assigned separately by) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 429.0 Td (an administrator or during local setup.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 406.0 Td (Buyer Module) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 388.0 Td (Buyers browse books, place orders, search and filter their Library, review physical order) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 375.0 Td (status, and request cancellation where allowed. PDF open and download actions check purchase) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 362.0 Td (ownership and paid status.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 339.0 Td (Seller Module) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 321.0 Td (Sellers create and edit their own book listings, upload covers and PDF files, view their) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 308.0 Td (catalogue, and manage orders for their books. A newly submitted or edited book requires) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 295.0 Td (admin approval before it appears in the public catalogue.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 272.0 Td (Admin Module) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 254.0 Td (Administrators review book submissions, manage user roles and active status, manage) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 241.0 Td (categories, view purchases, and update purchase refund status.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 215.0 Td (3.3 User Interface Design) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 194.0 Td (The interface uses Blade templates and separate layouts for the storefront and role-specific) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 181.0 Td (portals. The views include the book catalogue, book details, checkout, buyer Library, seller) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 168.0 Td (catalogue and orders, and admin pages. Front-end assets are built with Vite and Tailwind) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 155.0 Td (CSS.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 129.0 Td (3.4 Database Design) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 108.0 Td (The main application data is stored in four tables. Laravel also creates supporting tables) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 95.0 Td (for users, cache, and background jobs.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 11 of 18) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 2634 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 8.2 Tf 56.0 728.0 Td (Table  |  Purpose  |  Example fields) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 719 m 558 719 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 712.0 Td (users  |  Buyer, seller, and admin accounts  |  Name, email, password, role, active status) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 703 m 558 703 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 696.0 Td (categories  |  Book categories  |  Name) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 687 m 558 687 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 680.0 Td (books  |  Seller book listings  |  Seller, category, title, author, price, format, stock,) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 669.0 Td (status, cover path, PDF path) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 660 m 558 660 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 653.0 Td (purchases  |  Buyer order records  |  Buyer, book, quantity, totals, payment method, status,) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 642.0 Td (shipping, tracking, cancellation fields) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 633 m 558 633 l S
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 623.0 Td (Relationships) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 605.0 Td (- A seller can have many books.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 589.5 Td (- A category can contain many books.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 574.0 Td (- A buyer can have many purchases.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 558.5 Td (- A book can be included in many purchases.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 543.0 Td (- Each purchase belongs to one buyer and one book.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 527.5 Td (- A purchase can record the admin user who reviewed a cancellation request.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 509.0 Td (Important Data Rules) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 491.0 Td (Book listings include a status such as pending, approved, or rejected. Purchases store price) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 478.0 Td (details such as subtotal, GST rate, GST amount, shipping fee, and final amount. Physical) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 465.0 Td (purchases also store delivery and tracking details. The application uses database) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 452.0 Td (transactions when reserving stock and creating physical orders.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 12 of 18) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+31 0 obj
+<< /Length 4537 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CHAPTER 4: CODING AND IMPLEMENTATION) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 678.0 Td (4.1 Development Tools) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 657.0 Td (The project uses PHP 8.2 or later, Laravel 12, Composer, a relational database, Blade) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 644.0 Td (templates, and Vite. Tailwind CSS is included in the front-end asset setup. Automated) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 631.0 Td (feature tests are written with PHPUnit and Laravel's testing tools.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 605.0 Td (4.2 Important Application Routes) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 584.0 Td (- / and /books/{book} show the catalogue and book details.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 568.5 Td (- /login and /register provide account access.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 553.0 Td (- /library shows a buyer's purchases.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 537.5 Td (- /library/{purchase}/open and /download serve an eligible purchased PDF.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 522.0 Td (- /seller/catalogue, /seller/orders, and /seller/payments are seller areas.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 506.5 Td (- /admin and its sub-pages provide administrator functions.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 491.0 Td (Buyer, seller, and admin routes require login and the correct role. Actions that change data) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 478.0 Td (use protected HTTP methods and Laravel validation.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 452.0 Td (4.3 Book Submission and Approval) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 431.0 Td (A seller submits the title, author, category, description, price, format, and relevant file) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 418.0 Td (or stock details. Cover images are validated and stored on the public disk. PDF files are) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 405.0 Td (stored on the private local disk. The book starts as pending. An administrator can approve) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 392.0 Td (or reject it. Only approved books are available in the public catalogue and checkout.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 366.0 Td (4.4 Checkout and Price Calculation) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 345.0 Td (The application calculates price totals on the server using the book's price, quantity, GST) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 332.0 Td (rate, and applicable shipping fee. The checkout request can include a quoted total so the) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 319.0 Td (server can reject a stale price. For physical books, the system checks stock inside a) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 306.0 Td (database transaction, decreases stock, and creates a purchase record.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 286.0 Td (PDF purchases use a demo prepaid flow and are recorded as paid by the application. Physical) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 273.0 Td (books can use demo prepaid or COD. A COD order remains unpaid until delivery and seller) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 260.0 Td (confirmation. These records do not prove that an external payment was received.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 234.0 Td (4.5 Order and Cancellation Handling) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 213.0 Td (Sellers update physical delivery progress. Buyers can view tracking numbers and delivery) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 200.0 Td (status in the Library. A buyer may submit a cancellation request for an eligible physical) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 187.0 Td (order before delivery. The seller reviews the request. The application blocks some payment) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 174.0 Td (and delivery changes while the request is pending. Stock is restored when an unshipped) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 161.0 Td (cancellation is approved.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 135.0 Td (4.6 Validation and Access Checks) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 13 of 18) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+33 0 obj
+<< /Length 822 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 728.0 Td (The application validates user input on the server. It checks role access and resource) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 715.0 Td (ownership before protected actions. PDF access checks that the signed-in buyer owns the) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 702.0 Td (purchase, that the purchase is paid, that the book is a PDF, and that the stored file) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 689.0 Td (exists. Laravel's web middleware also provides CSRF protection for form requests.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 14 of 18) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+35 0 obj
+<< /Length 5542 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CHAPTER 5: SYSTEM TESTING) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 678.0 Td (5.1 Testing Approach) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 657.0 Td (The project contains automated feature tests. They use Laravel's test framework to send) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 644.0 Td (requests and check responses and database changes. This report was prepared by inspecting) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 631.0 Td (the source code and test files. It does not state that the tests were run for this report,) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 618.0 Td (and it does not claim a pass rate.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 592.0 Td (5.2 Areas Covered by Existing Feature Tests) Tj ET
+0.090 0.200 0.350 rg BT /F2 8.2 Tf 56.0 571.0 Td (Test area  |  Expected behavior checked in the project tests) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 562 m 558 562 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 555.0 Td (Purchase and payment  |  Valid purchase flow, payment method restrictions, and payment status) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 544.0 Td (rules) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 535 m 558 535 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 528.0 Td (Quantity and stock  |  Quantity validation, stock limits, and stock restoration on) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 517.0 Td (cancellation) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 508 m 558 508 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 501.0 Td (PDF access  |  Only the paid owner can open or download a PDF purchase) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 492 m 558 492 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 485.0 Td (Price and GST  |  Server-side totals, GST rounding, shipping rules, and stale quote rejection) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 476 m 558 476 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 469.0 Td (Cancellation  |  Buyer request rules, seller review, ownership checks, and delivery) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 458.0 Td (restrictions) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 449 m 558 449 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 442.0 Td (Seller access  |  Sellers can see and update only their own books and orders) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 433 m 558 433 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 426.0 Td (Library  |  Buyer order filters, search, counts, and private order details) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 417 m 558 417 l S
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 404.0 Td (5.3 Sample Test Cases for Project Demonstration) Tj ET
+0.090 0.200 0.350 rg BT /F2 8.2 Tf 56.0 383.0 Td (ID  |  Test  |  Expected result) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 374 m 558 374 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 367.0 Td (TC01  |  Register a buyer with valid details  |  Account is created and the user can sign in) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 358 m 558 358 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 351.0 Td (TC02  |  Open a seller-only page as a buyer  |  Access is denied) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 342 m 558 342 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 335.0 Td (TC03  |  View a pending book as a public visitor  |  The book is not available in the public) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 324.0 Td (catalogue) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 315 m 558 315 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 308.0 Td (TC04  |  Buy an approved PDF using the demo flow  |  A purchase is recorded and PDF actions) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 297.0 Td (appear in the buyer's Library) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 288 m 558 288 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 281.0 Td (TC05  |  Open another buyer's PDF purchase URL  |  Access is denied) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 272 m 558 272 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 265.0 Td (TC06  |  Order a physical quantity greater than available stock  |  The order is rejected and) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 254.0 Td (stock is not reduced) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 245 m 558 245 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 238.0 Td (TC07  |  Place a physical COD order  |  Order is recorded as pending with delivery details) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 229 m 558 229 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 222.0 Td (TC08  |  Request cancellation for an eligible physical order  |  Request is recorded and shown) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 211.0 Td (for seller review) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 202 m 558 202 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 195.0 Td (TC09  |  Seller views another seller's order  |  Access is denied) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 186 m 558 186 l S
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 179.0 Td (TC10  |  Submit a stale checkout total  |  The server rejects it and asks the buyer to review) Tj ET
+0.130 0.170 0.220 rg BT /F1 8.2 Tf 56.0 168.0 Td (the current price) Tj ET
+0.860 0.880 0.910 RG 0.4 w 54 159 m 558 159 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 152.0 Td (These are useful demonstration cases. Their results should be recorded only after they are) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 139.0 Td (run in the intended project environment.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 15 of 18) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 35 0 R >>
+endobj
+37 0 obj
+<< /Length 3357 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CHAPTER 6: APPLICATION OUTPUT AND USER WORKFLOWS) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 684.0 Td (This chapter describes the current application pages by their purpose. It does not claim) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 671.0 Td (that screenshots from the older PHP application show the Laravel project.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 645.0 Td (6.1 Public Catalogue) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 624.0 Td (The public catalogue displays approved books with search and format filters. A visitor can) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 611.0 Td (open a book detail page. Buying actions are available to signed-in buyers.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 585.0 Td (6.2 Buyer Pages) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 564.0 Td (The buyer pages include registration, login, book details, checkout, payment success for) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 551.0 Td (prepaid orders, and the Library. The Library can filter and search purchases. Paid PDF) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 538.0 Td (purchases provide reading and download actions. Physical purchases show order and delivery) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 525.0 Td (information.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 499.0 Td (6.3 Seller Pages) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 478.0 Td (Seller pages include the dashboard, book catalogue, book submission and editing forms, order) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 465.0 Td (list, order details, and payment information. The seller can see review status for book) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 452.0 Td (submissions and update eligible physical order progress.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 426.0 Td (6.4 Administrator Pages) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 405.0 Td (Admin pages include a dashboard, book approval list, user list, category manager, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 392.0 Td (purchase list. Admin actions are restricted to users with the admin role.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 366.0 Td (6.5 Main Workflow Summary) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 345.0 Td (- A buyer or seller creates an account and signs in.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 329.5 Td (- A seller adds a book and waits for admin review.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 314.0 Td (- An administrator approves the book.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 298.5 Td (- A buyer selects the approved book and completes the available checkout flow.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 283.0 Td (- The buyer views the purchase in the Library.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 267.5 Td (- For physical books, the seller updates order and delivery progress.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 252.0 Td (- If cancellation is requested, the seller reviews it before the order can proceed.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 16 of 18) Tj ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 37 0 R >>
+endobj
+39 0 obj
+<< /Length 4449 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (CHAPTER 7: LIMITATIONS, CONCLUSION, AND FUTURE SCOPE) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 678.0 Td (7.1 Drawbacks and Limitations) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 654.0 Td (Demo Payment) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 636.0 Td (The prepaid flow is for demonstration. It does not connect to a payment gateway or) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 623.0 Td (independently verify payment. A purchase marked paid by the demo should not be treated as a) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 610.0 Td (real transaction.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 587.0 Td (Refund Record Only) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 569.0 Td (Admin and seller actions can update purchase status. The project does not issue an actual) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 556.0 Td (refund through a payment provider.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 533.0 Td (Courier Integration) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 515.0 Td (The project stores a tracking number and delivery status. It does not query a courier) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 502.0 Td (service for live location updates.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 479.0 Td (Production Readiness) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 461.0 Td (Before public use, the application needs production environment configuration, secure) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 448.0 Td (deployment, backups, logging and monitoring, and operational review. Account suspension is) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 435.0 Td (checked at login; the current role middleware does not check active status on every request.) Tj ET
+0.200 0.360 0.510 rg BT /F2 10.5 Tf 56.0 412.0 Td (Email and Account Recovery) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 394.0 Td (The project does not provide a complete email verification or password reset workflow.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 368.0 Td (7.2 Conclusion) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 347.0 Td (Mizo E-Book Store is a Laravel web application for managing PDF and physical book listings) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 334.0 Td (and orders. Buyers can browse approved books and view their purchases. Sellers can manage) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 321.0 Td (their books and orders. Administrators can review listings and manage users, categories, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 308.0 Td (purchase records.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 288.0 Td (The application demonstrates role-based access, book approval, server-side price) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 275.0 Td (calculation, stock control, PDF ownership checks, delivery tracking, and cancellation) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 262.0 Td (review. Its prepaid payment flow is only a demo, so the project is a learning prototype) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.5 Tf 56.0 249.0 Td (rather than a complete production payment system.) Tj ET
+0.140 0.300 0.450 rg BT /F2 12 Tf 54.0 223.0 Td (7.3 Future Scope of Enhancement) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 202.0 Td (- Connect a real payment provider and verify payment callbacks.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 186.5 Td (- Connect refunds to the payment provider.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 171.0 Td (- Add email notifications for account and order updates.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 155.5 Td (- Add password reset and email verification.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 140.0 Td (- Add courier service integration for live tracking.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 124.5 Td (- Check account active status on every authenticated request.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 109.0 Td (- Add more reports and exports for sellers and administrators.) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 93.5 Td (- Add deployment documentation, backups, monitoring, and operational security settings.) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 17 of 18) Tj ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 39 0 R >>
+endobj
+41 0 obj
+<< /Length 981 >>
+stream
+0.090 0.200 0.350 rg 0 752 612 40 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 54.0 767.0 Td (MIZO E-BOOK STORE  /  PROJECT DOCUMENTATION) Tj ET
+0.820 0.850 0.890 RG 0.6 w 54 47 m 558 47 l S
+0.090 0.200 0.350 rg BT /F2 16 Tf 54.0 717.0 Td (BIBLIOGRAPHY) Tj ET
+0.830 0.870 0.910 RG 0.6 w 54 692 m 558 692 l S
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 684.0 Td (- Laravel. Laravel 12 Documentation. https://laravel.com/docs/12.x) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 668.5 Td (- PHP Documentation Group. PHP Manual. https://www.php.net/manual/en/) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 653.0 Td (- Composer. Composer Documentation. https://getcomposer.org/doc/) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 637.5 Td (- Tailwind Labs. Tailwind CSS Documentation. https://tailwindcss.com/docs) Tj ET
+0.130 0.170 0.220 rg BT /F1 9.3 Tf 60.0 622.0 Td (- Vite. Vite Documentation. https://vite.dev/guide/) Tj ET
+0.380 0.450 0.530 rg BT /F1 8 Tf 54.0 29.0 Td (Page 18 of 18) Tj ET
+endstream
+endobj
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 41 0 R >>
+endobj
+xref
+0 43
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000247 00000 n 
+0000000317 00000 n 
+0000000392 00000 n 
+0000001916 00000 n 
+0000002052 00000 n 
+0000003689 00000 n 
+0000003825 00000 n 
+0000004934 00000 n 
+0000005071 00000 n 
+0000006020 00000 n 
+0000006158 00000 n 
+0000007355 00000 n 
+0000007493 00000 n 
+0000010341 00000 n 
+0000010479 00000 n 
+0000011542 00000 n 
+0000011680 00000 n 
+0000016316 00000 n 
+0000016454 00000 n 
+0000018016 00000 n 
+0000018154 00000 n 
+0000022538 00000 n 
+0000022676 00000 n 
+0000024486 00000 n 
+0000024624 00000 n 
+0000029115 00000 n 
+0000029253 00000 n 
+0000031940 00000 n 
+0000032078 00000 n 
+0000036668 00000 n 
+0000036806 00000 n 
+0000037680 00000 n 
+0000037818 00000 n 
+0000043413 00000 n 
+0000043551 00000 n 
+0000046961 00000 n 
+0000047099 00000 n 
+0000051601 00000 n 
+0000051739 00000 n 
+0000052772 00000 n 
+trailer
+<< /Size 43 /Root 1 0 R >>
+startxref
+52910
+%%EOF
