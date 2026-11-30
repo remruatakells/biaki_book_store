@@ -1,0 +1,4 @@
+<dialog id="seller-book-dialog" data-seller-book-dialog aria-labelledby="seller-dialog-title" class="m-auto max-h-[92dvh] w-[calc(100%-1rem)] max-w-5xl overflow-y-auto rounded-3xl border-0 bg-paper p-0 text-slate-800 shadow-2xl backdrop:bg-slate-950/60 sm:w-[calc(100%-3rem)]">
+    <div class="sticky top-0 z-20 flex items-center justify-between gap-4 border-b border-slate-200 bg-white px-5 py-4 sm:px-7"><h2 id="seller-dialog-title" class="font-bold">{{ $dialogTitle ?? 'Book sales & orders' }}</h2><form method="dialog"><button data-seller-dialog-close class="btn-secondary" aria-label="Close book details" autofocus>Close ✕</button></form></div>
+    <div class="p-5 sm:p-7"><p data-seller-dialog-message role="status" aria-live="polite" class="mb-4 text-sm text-teal-800" hidden></p><button type="button" data-seller-dialog-retry class="btn-secondary mb-4" hidden>Try again</button><div data-seller-dialog-content></div></div>
+</dialog>

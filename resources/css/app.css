@@ -37,3 +37,82 @@
     .data-card { @apply rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md; }
     .status-pill { @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-bold; }
 }
+
+@layer components {
+    .book-cover-stage {
+        position: relative;
+        aspect-ratio: 4 / 5;
+        overflow: hidden;
+        background: radial-gradient(ellipse at 50% 36%, #fff 0, #f1f5f9 68%, #e8eef3 100%);
+    }
+    .book-cover-stage::after {
+        content: '';
+        position: absolute;
+        bottom: 1.1rem;
+        left: 23%;
+        right: 23%;
+        height: .65rem;
+        border-radius: 50%;
+        background: #102a4320;
+        filter: blur(9px);
+    }
+    .book-cover-position { position: absolute; inset: 1rem; display: grid; place-items: center; }
+    .book-cover-sleeve {
+        position: relative;
+        z-index: 1;
+        height: 100%;
+        max-width: 100%;
+        aspect-ratio: 2 / 3;
+        overflow: hidden;
+        border-radius: 3px 7px 7px 3px;
+        background: white;
+        box-shadow: 1px 2px 3px #102a4314, 7px 11px 20px #102a4324;
+        transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .book-cover-sleeve::after { content: ''; position: absolute; inset: 0 auto 0 0; width: 6px; background: linear-gradient(90deg, #0002, #fff2, transparent); pointer-events: none; }
+    .book-cover-image { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .book-cover-sleeve--image { background: transparent; box-shadow: none; }
+    .book-cover-sleeve--image::after { display: none; }
+    .book-cover-sleeve--image .book-cover-image { filter: drop-shadow(5px 10px 9px #102a4333); }
+    .group:hover .book-cover-sleeve--image, .group:focus-within .book-cover-sleeve--image { box-shadow: none; }
+    .book-cover-fallback { position: relative; display: flex; height: 100%; flex-direction: column; justify-content: space-between; padding: 12%; color: #fff; }
+    .book-cover-fallback::before { content: ''; position: absolute; inset: 7px; border: 1px solid #ffffff26; border-radius: 1px 3px 3px 1px; pointer-events: none; }
+    .book-cover-fallback--teal { background: linear-gradient(145deg, #1e6864, #173d45); }
+    .book-cover-fallback--indigo { background: linear-gradient(145deg, #424c78, #1c2947); }
+    .book-cover-fallback--clay { background: linear-gradient(145deg, #975f49, #593f42); }
+    .book-cover-imprint { display: flex; align-items: center; gap: 6px; font-size: clamp(8px, .7vw, 10px); letter-spacing: .04em; opacity: .8; }
+    .book-cover-imprint > span { display: grid; width: 20px; height: 20px; place-items: center; border: 1px solid #ffffff40; border-radius: 4px; font-weight: 800; }
+    .book-cover-rule { display: block; width: 24px; height: 3px; margin-bottom: 14px; background: #e7c68a; }
+    .book-cover-name { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow-wrap: anywhere; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1rem, 1.6vw, 1.5rem); line-height: 1.16; font-weight: 600; }
+    .book-cover-author { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin-top: 12px; font-size: clamp(9px, .8vw, 12px); line-height: 1.5; opacity: .7; }
+    .book-cover-edition { font-size: 8px; letter-spacing: .14em; text-transform: uppercase; opacity: .6; }
+    .group:hover .book-cover-sleeve, .group:focus-within .book-cover-sleeve { transform: translateY(-4px) rotate(-1deg); box-shadow: 1px 2px 3px #102a4314, 9px 16px 24px #102a432b; }
+    .book-cover-stage--compact .book-cover-position { inset: .75rem; }
+    .book-cover-stage--compact::after { bottom: .6rem; }
+    .book-cover-stage--compact .book-cover-fallback { padding: 10%; }
+    .book-cover-stage--detail { width: 100%; max-width: 22rem; margin-inline: auto; border-radius: 12px; }
+    .book-cover-stage--detail .book-cover-name { font-size: clamp(1.4rem, 2.3vw, 2rem); }
+    .book-cover-stage--interactive .book-cover-position { perspective: 1200px; }
+    .book-open-scene { position: relative; width: 100%; height: 100%; }
+    .book-open-summary { position: absolute; inset: 0 4%; display: flex; flex-direction: column; justify-content: flex-start; overflow: hidden; border: 1px solid #dce5e8; border-radius: 8px; background: linear-gradient(110deg, #f1f5f5, #fff 15%, #fff); padding: 1rem 1.35rem; text-align: center; box-shadow: 4px 8px 20px #102a431c; opacity: 0; transform: scale(.96); transition: opacity .35s ease .2s, transform .45s ease .2s; }
+    .book-open-summary [data-summary-content] { display: grid; flex: 1; align-content: center; margin-top: .5rem; }
+    .summary-page-flip { position: absolute; z-index: 4; inset: 0; display: flex; flex-direction: column; justify-content: flex-start; overflow: hidden; border: 1px solid #dce5e8; border-radius: inherit; background: linear-gradient(110deg, #f1f5f5, #fff 15%, #fff); padding: 1rem 1.35rem; box-shadow: 0 3px 10px #102a431c; backface-visibility: hidden; pointer-events: none; }
+    .summary-page-flip-next { transform-origin: left center; animation: summary-page-flip-next .55s ease-in forwards; }
+    .summary-page-flip-previous { transform-origin: left center; animation: summary-page-flip-previous .55s ease-out both; }
+    @keyframes summary-page-flip-next { 0% { opacity: 1; transform: perspective(900px) rotateY(0); } 45% { opacity: .7; } 100% { opacity: 0; transform: perspective(900px) rotateY(-110deg); } }
+    @keyframes summary-page-flip-previous { 0% { opacity: 0; transform: perspective(900px) rotateY(-110deg); } 55% { opacity: .7; } 100% { opacity: 1; transform: perspective(900px) rotateY(0); } }
+    .book-open-trigger { position: absolute; z-index: 2; top: 0; left: 50%; display: block; width: auto; height: 100%; aspect-ratio: 2 / 3; padding: 0; border: 0; background: transparent; text-align: left; cursor: pointer; transform: translateX(-50%); transform-style: preserve-3d; transform-origin: left center; transition: transform .8s cubic-bezier(.2,.75,.25,1); }
+    .book-open-trigger .book-cover-sleeve { width: auto; max-width: 100%; height: 100%; aspect-ratio: 2 / 3; }
+    .book-open-trigger .book-cover-sleeve, .book-open-trigger .book-cover-sleeve * { backface-visibility: hidden; }
+    .book-cover-back { position: absolute; inset: 0; overflow: hidden; border: 1px solid #d6d0c5; border-radius: 3px 7px 7px 3px; background: #f4f0e7; box-shadow: inset 5px 0 8px #5b55431c; backface-visibility: hidden; transform: rotateY(180deg); }
+    .book-cover-back-image { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .book-cover-back-fallback { display: flex; height: 100%; flex-direction: column; justify-content: space-between; padding: 12%; color: #fff; }
+    .book-open-trigger:focus-visible { outline: 3px solid #0f766e; outline-offset: 3px; border-radius: 6px; }
+    .book-open-scene.is-open .book-open-trigger { transform: translateX(-50%) rotateY(-155deg); }
+    .book-open-scene.is-open .book-open-summary { opacity: 1; transform: scale(1); }
+    .book-open-hint { position: absolute; z-index: 3; right: .4rem; bottom: .5rem; border-radius: 999px; background: #fffE; padding: .35rem .65rem; color: #475569; font-size: 11px; font-weight: 700; box-shadow: 0 2px 8px #102a4318; pointer-events: none; transition: opacity .2s ease; }
+    .book-open-scene.is-open .book-open-hint { opacity: 0; }
+    @media (max-width: 639px) { .book-open-summary, .summary-page-flip { padding: .7rem .85rem; } }
+    @media (max-width: 639px) { .book-cover-stage--detail { max-width: 16rem; } }
+    @media (prefers-reduced-motion: reduce) { .book-cover-sleeve, .book-open-trigger, .book-open-summary { transition: none; } .group:hover .book-cover-sleeve, .group:focus-within .book-cover-sleeve { transform: none; } .book-open-trigger { transform: translateX(-50%); } .book-open-scene.is-open .book-open-trigger { transform: translateX(-50%) rotateY(-155deg); } }
+}

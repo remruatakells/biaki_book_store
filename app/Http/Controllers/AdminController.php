@@ -8,7 +8,16 @@ class AdminController extends Controller {
  public function users(Request $request){ $this->admin(); $users=User::withCount(['books','purchases'])->when($request->role,fn($q,$role)=>$q->where('role',$role))->when($request->status !== null && $request->status !== '',fn($q)=>$q->where('is_active',$request->status==='active'))->when($request->q,fn($q,$term)=>$q->where(fn($user)=>$user->where('name','like',"%$term%")->orWhere('email','like',"%$term%")))->latest()->paginate(15)->withQueryString(); $counts=['all'=>User::count(),'buyer'=>User::where('role','buyer')->count(),'seller'=>User::where('role','seller')->count(),'admin'=>User::where('role','admin')->count(),'suspended'=>User::where('is_active',false)->count()]; return view('admin.users',compact('users','counts')); }
  public function updateUserRole(Request $request,User $user){ $this->admin(); abort_if($user->id===auth()->id(),422,'I role i thlak thei lo.'); $user->update($request->validate(['role'=>'required|in:admin,seller,buyer'])); return back()->with('success','User role update fel a ni.'); }
  public function toggleUser(User $user){ $this->admin(); abort_if($user->id===auth()->id(),422,'I account i suspend thei lo.'); $user->update(['is_active'=>!$user->is_active]); return back()->with('success','User status update fel a ni.'); }
- public function refund(Purchase $purchase){ $this->admin(); $purchase->update(['status'=>'refunded']); return back()->with('success','Refund status update fel a ni.'); }
+ public function refund(Purchase $purchase){
+  $this->admin();
+  \Illuminate\Support\Facades\DB::transaction(function () use ($purchase) {
+   $purchase = Purchase::lockForUpdate()->findOrFail($purchase->id);
+   abort_if($purchase->hasPendingCancellation(),422,'The seller must review the pending cancellation request first.');
+   abort_unless($purchase->status === 'paid',422,'Only paid purchases can be marked refunded.');
+   $purchase->update(['status'=>'refunded']);
+  });
+  return back()->with('success','Refund status update fel a ni.');
+ }
  public function destroyBook(Book $book){ $this->admin(); $book->delete(); return back()->with('success','Book delete fel a ni.'); }
  public function categories(){ $this->admin(); return view('admin.categories',['categories'=>Category::withCount('books')->orderBy('name')->paginate(12)]); }
  public function storeCategory(Request $request){ $this->admin(); Category::create($request->validate(['name'=>'required|string|max:100|unique:categories'])); return back()->with('success','Category add fel a ni.'); }
