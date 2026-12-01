@@ -1,5 +1,5 @@
 @extends('layouts.portal')
-@section('title', 'My Library · Mizo E-Books')
+@section('title', 'My Library · Biaki Book Store')
 @section('content')
 <div class="mb-7 flex flex-wrap items-center justify-between gap-4">
     <div><p class="eyebrow">Buyer library</p><h1 class="page-title mt-2">My library</h1><p class="page-subtitle">Open your books, manage purchases and follow deliveries.</p></div>

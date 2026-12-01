@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Discover books · Mizo E-Books')
+@section('title', 'Discover books · Biaki Book Store')
 @section('content')
 <div class="mb-3 flex flex-wrap items-center justify-between gap-4">
     <div><p class="eyebrow">Storefront</p><h1 class="page-title mt-2">Find your next read</h1><p class="page-subtitle">Explore PDF books and physical editions from Mizo authors.</p></div>

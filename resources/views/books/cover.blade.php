@@ -10,7 +10,7 @@
         <div class="book-cover-sleeve {{ $book->cover_path ? 'book-cover-sleeve--image' : '' }}">
             @if($book->cover_path)<img data-book-cover-image class="book-cover-image" src="{{ Storage::url($book->cover_path) }}" alt="Cover of {{ $book->title }}" loading="{{ ($large ?? false) ? 'eager' : 'lazy' }}" decoding="async">@endif
             <div data-book-cover-fallback class="book-cover-fallback book-cover-fallback--{{ $coverTone }}" @if($book->cover_path) hidden @endif aria-hidden="true">
-                <span class="book-cover-imprint"><span>M</span>Mizo E-Books</span>
+                <span class="book-cover-imprint"><span>M</span>Biaki Book Store</span>
                 <div class="book-cover-lettering"><span class="book-cover-rule"></span><p class="book-cover-name">{{ $book->title }}</p><p class="book-cover-author">{{ $book->author ?: 'Independent author' }}</p></div>
                 <span class="book-cover-edition">{{ $book->isPhysical() ? 'Physical edition' : 'Digital edition' }}</span>
             </div>
@@ -20,7 +20,7 @@
                 @if($book->cover_path)
                     <img class="book-cover-back-image" src="{{ Storage::url($book->cover_path) }}" alt="">
                 @else
-                    <div class="book-cover-back-fallback book-cover-fallback--{{ $coverTone }}"><span class="book-cover-imprint"><span>M</span>Mizo E-Books</span><div class="book-cover-lettering"><span class="book-cover-rule"></span><p class="book-cover-name">{{ $book->title }}</p><p class="book-cover-author">{{ $book->author ?: 'Independent author' }}</p></div><span class="book-cover-edition">{{ $book->isPhysical() ? 'Physical edition' : 'Digital edition' }}</span></div>
+                    <div class="book-cover-back-fallback book-cover-fallback--{{ $coverTone }}"><span class="book-cover-imprint"><span>M</span>Biaki Book Store</span><div class="book-cover-lettering"><span class="book-cover-rule"></span><p class="book-cover-name">{{ $book->title }}</p><p class="book-cover-author">{{ $book->author ?: 'Independent author' }}</p></div><span class="book-cover-edition">{{ $book->isPhysical() ? 'Physical edition' : 'Digital edition' }}</span></div>
                 @endif
             </div>
             </button>

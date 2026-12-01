@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Login · Mizo E-Books')
+@section('title', 'Login · Biaki Book Store')
 @section('content')
 <section class="mx-auto max-w-md py-6 sm:py-12">
     <div class="card overflow-hidden"><div class="bg-ink px-7 py-8 text-white"><p class="text-sm font-semibold uppercase tracking-[.18em] text-gold">Welcome back</p><h1 class="mt-2 text-3xl font-bold">Continue reading.</h1><p class="mt-2 text-slate-300">Access your library or manage your book store.</p></div>

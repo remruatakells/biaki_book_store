@@ -21,7 +21,7 @@
     <div class="flex shrink-0 items-center justify-between gap-3 px-5 py-5 lg:px-6 lg:py-7">
         <a href="{{ route('books.index') }}" class="flex min-w-0 items-center gap-3 rounded-xl">
             <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gold text-lg font-black text-navy shadow-lg shadow-black/10">M</span>
-            <span><b class="block text-sm tracking-wide text-white">Mizo E-Books</b><span class="mt-0.5 block text-[10px] font-semibold uppercase tracking-[.2em] text-slate-400">{{ $role }} workspace</span></span>
+            <span><b class="block text-sm tracking-wide text-white">Biaki Book Store</b><span class="mt-0.5 block text-[10px] font-semibold uppercase tracking-[.2em] text-slate-400">{{ $role }} workspace</span></span>
         </a>
         <button type="button" data-sidebar-toggle aria-expanded="true" aria-controls="workspace-menu" class="inline-flex min-h-10 items-center gap-2 rounded-xl border border-white/15 px-3 text-xs font-semibold text-slate-200 hover:bg-white/10 lg:hidden"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
     </div>

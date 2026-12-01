@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>@yield('title', 'Portal · Mizo E-Books')</title>@vite(['resources/css/app.css', 'resources/js/app.js'])</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>@yield('title', 'Portal · Biaki Book Store')</title>@vite(['resources/css/app.css', 'resources/js/app.js'])</head>
 <body class="bg-mist text-slate-800">
 <div class="min-h-screen lg:flex">
     @include('layouts.sidebar')

@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', $book->title.' · Mizo E-Books')
+@section('title', $book->title.' · Biaki Book Store')
 @section('content')
 @php
     $selectedMethod = old('payment_method') === 'cod' && $book->isPhysical() ? 'cod' : 'prepaid';

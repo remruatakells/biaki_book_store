@@ -1,5 +1,5 @@
 @extends('layouts.portal')
-@section('title', 'Seller Studio · Mizo E-Books')
+@section('title', 'Seller Studio · Biaki Book Store')
 @section('content')
 <div data-seller-live-region>
 <div class="mb-7 flex flex-wrap items-center justify-between gap-4"><div><p class="eyebrow">Seller studio</p><h1 class="page-title mt-2">Your store at a glance</h1><p class="page-subtitle">A clear view of your books, orders and collections.</p></div><a class="btn-primary" href="{{ route('seller.catalogue') }}">Manage catalogue →</a></div>

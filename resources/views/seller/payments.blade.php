@@ -1,5 +1,5 @@
 @extends('layouts.portal')
-@section('title', 'Payments · Mizo E-Books')
+@section('title', 'Payments · Biaki Book Store')
 @section('content')
 <div data-seller-live-region>
 <div class="mb-8"><p class="eyebrow">Seller studio</p><h1 class="page-title mt-2">Payments</h1><p class="page-subtitle">Review prepaid payments and COD collections. Confirm receipt only after you receive the money.</p></div>

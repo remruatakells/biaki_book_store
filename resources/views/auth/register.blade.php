@@ -1,7 +1,7 @@
 @extends('layouts.app')
-@section('title', 'Create account · Mizo E-Books')
+@section('title', 'Create account · Biaki Book Store')
 @section('content')
-<section class="mx-auto max-w-xl py-6 sm:py-12"><div class="card overflow-hidden"><div class="bg-ink px-7 py-8 text-white"><p class="text-sm font-semibold uppercase tracking-[.18em] text-gold">Join Mizo E-Books</p><h1 class="mt-2 text-3xl font-bold">Your next chapter starts here.</h1><p class="mt-2 text-slate-300">Read great books or sell your own PDF publications.</p></div>
+<section class="mx-auto max-w-xl py-6 sm:py-12"><div class="card overflow-hidden"><div class="bg-ink px-7 py-8 text-white"><p class="text-sm font-semibold uppercase tracking-[.18em] text-gold">Join Biaki Book Store</p><h1 class="mt-2 text-3xl font-bold">Your next chapter starts here.</h1><p class="mt-2 text-slate-300">Read great books or sell your own PDF publications.</p></div>
 <form class="grid gap-5 p-7" method="POST" action="{{ route('register') }}">@csrf
     <div><label class="form-label" for="name">Full name</label><input class="form-input" id="name" name="name" value="{{ old('name') }}" autocomplete="name" required autofocus>@error('name')<p class="mt-1 text-sm text-rose-600">{{ $message }}</p>@enderror</div>
     <div><label class="form-label" for="email">Email address</label><input class="form-input" id="email" name="email" type="email" value="{{ old('email') }}" autocomplete="email" required>@error('email')<p class="mt-1 text-sm text-rose-600">{{ $message }}</p>@enderror</div>

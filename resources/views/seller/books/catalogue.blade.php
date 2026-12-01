@@ -1,5 +1,5 @@
 @extends('layouts.portal')
-@section('title', 'Your Catalogue · Mizo E-Books')
+@section('title', 'Your Catalogue · Biaki Book Store')
 @section('content')
 <div data-seller-live-region>
 <div class="mb-8 flex flex-wrap items-end justify-between gap-4"><div><p class="eyebrow">Seller studio</p><h1 class="page-title mt-2">Your catalogue</h1><p class="page-subtitle">See stock, copies sold and payments collected for each book.</p></div><button class="btn-primary" type="button" data-add-book-open aria-haspopup="dialog" aria-controls="add-book-dialog">+ Add book</button></div>
